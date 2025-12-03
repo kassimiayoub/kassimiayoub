@@ -31,15 +31,6 @@
 
 ---
 
-### 🎓 42 Intra Badge
-<p align="left">
-  <img src="https://badge.mediaplus.ma/greenbinary/kassimiayoub" alt="42 Badge" />
-</p>
-
-> 🏫 **1337 Khouribga** — part of the international **42 Network**
-
----
-
 ### 🌐 Connect With Me
 <p>
   <a href="https://github.com/kassimiayoub" target="_blank"><img src="https://img.shields.io/badge/GitHub-000?logo=github&style=for-the-badge" /></a>
@@ -53,14 +44,6 @@
 ✔ Project-based knowledge  
 ✔ No teachers — only logic, collaboration & problem solving  
 ✔ Focus on algorithms, memory, performance, and software engineering  
-
----
-
-### 📈 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kassimiayoub&show_icons=true&theme=radical" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kassimiayoub&layout=compact&theme=radical" height="170" />
-</p>
 
 ---
 
